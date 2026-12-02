@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: liquidpy
-  version: "0.10.1"
+  version: "0.10.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/liquidpy-${{ version }}.tar.gz
-  sha256: b12406e5f18619bb256422363b36e0adad479e9294e8efb778428cfccd453f5a
+  sha256: 749b1f985c4ea96080ca8f4dbb9b9d26c6143ee415455ada4ad2630427e9b869
 
 build:
   number: 0
